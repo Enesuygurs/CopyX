@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SaveX</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="title">CopyX</div>
+  </header>
+
+  <div class="container">
+    <main id="mainView" class="content">
+      <div id="statusMessage" class="status-message" aria-hidden="true" style="display:block;">Ready</div>
+      <button id="enableCopyBtn" class="btn primary">Enable Copy</button>
+      <div style="margin-top:4px; display:flex; align-items:center; justify-content:center; gap:6px;">
+        <button id="autoToggleBtn" class="btn auto-toggle auto-disabled">Remember This Site</button>
+      </div>
+    </main>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
