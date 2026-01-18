@@ -1,5 +1,7 @@
 /* CopyX - Popup Script */
 
+'use strict';
+
 function showStatus(message, persistent = false, type = 'default') {
   const el = document.getElementById('statusMessage');
   if (!el) return;
