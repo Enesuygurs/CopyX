@@ -31,7 +31,8 @@
 ## 📸 Screenshots
 
 <div align="center">
-
+<img width="316" height="193" alt="1" src="https://github.com/user-attachments/assets/44d1b079-7dd2-4259-80f5-0659c6f4ac44" />
+<img width="316" height="193" alt="2" src="https://github.com/user-attachments/assets/9eaf7616-293e-45a9-8569-b4e2defdd590" />
 </div>
 
 ## 💻 Installation
