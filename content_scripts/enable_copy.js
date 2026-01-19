@@ -1,7 +1,6 @@
 /* CopyX - Content Script */
 
 (function(){
-  'use strict';
   try {
     if (window.__copyEnabled) {
       const m = document.createElement('div');

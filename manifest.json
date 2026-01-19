@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "CopyX",
-  "version": "1.0.2",
+  "version": "1.0.0",
   "description": "Enable text selection and copying on sites that block it.",
   "permissions": [
     "storage",

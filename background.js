@@ -1,7 +1,5 @@
 /* CopyX - Background Service Worker */
 
-'use strict';
-
 chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
   if (!message || !message.action) return;
   if (message.action === 'save-current-site') {
